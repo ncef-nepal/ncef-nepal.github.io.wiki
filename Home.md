@@ -33,7 +33,7 @@ If you have any questions, suggestions, or feedback regarding this wiki, please 
 
 - Email: [nepal.christian.engineering@gmail.com](mailto:nepal.christian.engineering@gmail.com)
 <!-- - Slack: [ncef.slack.com](https://ncef.slack.com) -->
-- GitHub: [github.com/ncef](https://github.com/ncef-nepal)
+- GitHub: [github.com/ncef-nepal](https://github.com/ncef-nepal)
 
 We value your input and are committed to continuously improving this wiki to better serve the NCEF community.
 
